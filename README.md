@@ -1,6 +1,6 @@
 # NYC Airbnb Price Classification
 
-University data science project (AID427). It predicts whether a New York Airbnb listing costs more than the median price.
+Individual university data science project (AID427). It predicts whether a New York Airbnb listing costs more than the median price.
 
 ## What the notebook does
 
